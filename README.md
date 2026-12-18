@@ -1,4 +1,4 @@
-# ¡Hola! Soy Emir Fernando Mendoza 👋
+# ¡Hola! Soy Emir Mendoza! 👋
 
 <div align="center">
 
@@ -38,11 +38,11 @@ Construyo proyectos para aprender, automatizar procesos y convertir ideas en sof
 ## En qué estoy trabajando
 
 ```text
-Java                  ███████████████░░░░░  En crecimiento constante
+Java                              ███████████████░░░░░  En crecimiento constante
 Programación orientada a objetos  ████████████████░░░░  Construyendo bases sólidas
-Bots y APIs           ████████████░░░░░░░░  Explorando nuevas posibilidades
-Bases de datos        ██████████░░░░░░░░░░  Aprendiendo integración con aplicaciones
-Redes e infraestructura █████████████░░░░░░░  Práctica y configuración
+Bots y APIs                       ████████████░░░░░░░░  Explorando nuevas posibilidades
+Bases de datos                    ██████████░░░░░░░░░░  Aprendiendo integración con aplicaciones
+Redes e infraestructura           █████████████░░░░░░░  Práctica y configuración
 ```
 
 ## Proyectos destacados
@@ -76,6 +76,6 @@ while (true) {
 
 ### Gracias por visitar mi perfil 🚀
 
-Si te interesa alguno de mis proyectos, ¡no dudes en explorarlo!
+Si te interesa alguno de mis proyectos, ¡no dudes en explorarlo!. Acepto criticas ☃️
 
 </div>
